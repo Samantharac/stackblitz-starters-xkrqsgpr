@@ -20,7 +20,7 @@ Evitar duplicação de código, facilitando a manutenção do sistema e permitin
 
 ---
 
-### 4. Para que serve `super`?
+### 4. Para que serve super?
 
 É utilizado para acessar o construtor ou os métodos da classe pai.
 
@@ -32,15 +32,15 @@ Evitar duplicação de código, facilitando a manutenção do sistema e permitin
 
 ---
 
-### 6. Por que a validação do e-mail deve ocorrer dentro de `setEmail()` utilizando a biblioteca?
+### 6. Por que a validação do e-mail deve ocorrer dentro de setEmail() utilizando a biblioteca?
 
 A biblioteca é responsável apenas por verificar se o e-mail é válido. O método setEmail() continua responsável por alterar o atributo privado da classe, preservando o encapsulamento e garantindo que apenas e-mails válidos sejam armazenados.
 
 ---
 
-### 7. Em quais situações utilizar `&&` e `||`?
+### 7. Em quais situações utilizar && e ||?
 
-O operador `&&` é utilizado quando todas as condições precisam ser verdadeiras para que a expressão retorne `true`.
+O operador && é utilizado quando todas as condições precisam ser verdadeiras para que a expressão retorne true.
 
 Exemplo:
 
